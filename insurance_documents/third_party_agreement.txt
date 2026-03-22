@@ -1,0 +1,15 @@
+Third Party Service Agreement
+-------------------------------
+Agreement ID: TPA-98765
+Date: 01-Feb-2025
+
+Parties:
+1. ABC Insurance Company
+2. XYZ Repair Garage
+
+Scope of Agreement:
+- XYZ Repair Garage provides repair services to policyholders of ABC Insurance.
+- Payments settled directly by the insurance company within 30 days.
+
+Termination Clause:
+- Either party may terminate with 60 days' notice.

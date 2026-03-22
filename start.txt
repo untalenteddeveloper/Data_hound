@@ -1,0 +1,16 @@
+1. python -m venv venv
+2. .\venv\Scripts\Activate.ps1 OR .\venv\Scripts\activate.bat
+
+
+3. pip install --upgrade pip
+pip install "torch" torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu
+
+4. pip install -r requirements.txt
+
+5. streamlit run app.py
+
+6. Goto http://localhost:8501
+
+
+
+https://chatgpt.com/share/68c59097-931c-8003-b505-d1221554d36c

@@ -1,0 +1,12 @@
+Claims Process Change Document
+---------------------------------
+Document ID: CPC-2025-03
+Effective Date: 15-Mar-2025
+
+Changes:
+1. Digital submission of claims is now mandatory.
+2. Claim settlement period reduced from 45 days to 30 days.
+3. Introduction of video-based claim verification.
+
+Communication:
+All stakeholders notified via email and official portal.

@@ -1,0 +1,14 @@
+Insurance Policy Document
+--------------------------
+Policy Number: POL123456
+Policyholder: John Doe
+Coverage: Comprehensive Auto Insurance
+Effective Date: 01-Jan-2025
+Expiry Date: 31-Dec-2025
+
+Terms & Conditions:
+1. The policy covers accidental damage, theft, fire, and natural disasters.
+2. Third-party liability is included.
+3. Exclusions: Drunk driving, illegal racing, war, and nuclear risks.
+
+Premium: $1200/year

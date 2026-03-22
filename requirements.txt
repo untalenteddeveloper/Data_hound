@@ -1,0 +1,9 @@
+streamlit
+pdfplumber
+python-docx
+python-pptx
+sentence-transformers
+transformers
+torch
+tqdm
+numpy

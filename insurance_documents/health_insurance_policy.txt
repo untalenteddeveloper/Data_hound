@@ -1,0 +1,16 @@
+Health Insurance Policy Document
+---------------------------------
+Policy Number: HIP123789
+Policyholder: Jane Smith
+Coverage: Family Health Plan
+Effective Date: 01-Jan-2025
+Expiry Date: 31-Dec-2025
+
+Coverage Includes:
+- Hospitalization expenses up to $100,000.
+- Pre and post hospitalization up to 30 days.
+- Maternity cover after 2 years.
+
+Exclusions:
+- Cosmetic treatments.
+- Self-inflicted injuries.

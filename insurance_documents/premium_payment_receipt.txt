@@ -1,0 +1,12 @@
+Premium Payment Receipt
+-------------------------------
+Receipt No: REC-2025-1001
+Date: 01-Jun-2025
+
+Received From: John Doe
+Policy Number: POL123456
+
+Amount Paid: $1200
+Payment Mode: Credit Card
+
+Acknowledged by: ABC Insurance Billing Dept.

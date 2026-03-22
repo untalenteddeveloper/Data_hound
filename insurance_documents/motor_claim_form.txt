@@ -1,0 +1,17 @@
+Motor Insurance Claim Form
+----------------------------
+Form ID: MCF-2025-09
+
+Policy Number: _____________
+Policyholder Name: _____________
+Accident Date: _____________
+Location: _____________
+
+Details:
+- Describe the incident: ____________________________
+- Police Report Attached: Yes/No
+- Witness Details: ____________________________
+
+Declaration:
+I declare all information provided is true.
+Signature: _____________

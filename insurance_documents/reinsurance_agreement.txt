@@ -1,0 +1,16 @@
+Reinsurance Agreement
+----------------------------
+Agreement ID: RE-2025-05
+Date: 01-Apr-2025
+
+Parties:
+1. ABC Insurance Company (Ceding Insurer)
+2. Global Reinsurance Ltd. (Reinsurer)
+
+Terms:
+- 30% of risks ceded to reinsurer.
+- Reinsurer liable for claims proportional to risk share.
+- Annual review and adjustment of agreement.
+
+Termination:
+12 months’ notice required for termination.
